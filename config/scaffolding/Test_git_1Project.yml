@@ -7,3 +7,85 @@ packages:
   gitUrl: https://github.com/Abd-umerco
   gitUsername: Abd-umerco
   gitBranch: main
+- name: WmB2BProvider
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: supported
+services:
+- serviceName: project.test_git_1.WmB2BProvider.com_webmethods_integrationcloud_b2b_v2.connections:twest
+  packages:
+  - name: Test_git_1Project
+    version: "1.0"
+  - name: WmB2BProvider
+    version: 12.0.0.0.80
+configurationVariables:
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.connectTimeout
+  : "300000"
+  cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.poolable: "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.readTimeout
+  : "300000"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.allowCircularRedirects
+  : "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.useExpectCont
+  : "false"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.providerUrl
+  : https://localhost/b2b
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.serverRedirectMax
+  : "5"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.useChunking
+  : "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cx.userName
+  : abdur.atif@umerco.com
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.httpContentCharSet
+  : ISO-8859-1
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.timeoutType
+  : none
+  cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cx.stageId: local
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.retryCount
+  : "1"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.sockBuffSize
+  : "8192"
+  cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cx.userId: abdur.atif@umerco.com
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.protocolVersion
+  : HTTP/1.1
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.followServerRedirects
+  : "true"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.keepAliveInterval
+  : "-1"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.connectionEnabled
+  : "false"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.pr.userAgent
+  : Cloudstreams
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..test_git_1..WmB2BProvider..com_webmethods_integrationcloud_b2b_v2..connections:twest.blockTimeout
+  : "1000"

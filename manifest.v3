@@ -9,18 +9,20 @@
   <null name="startup_services"/>
   <null name="shutdown_services"/>
   <null name="replication_services"/>
-  <null name="requires"/>
+  <record name="requires" javaclass="com.wm.util.Values">
+    <value name="WmB2BProvider">12.0.0.0.80</value>
+  </record>
   <null name="lazy_load_node_types"/>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">3</value>
+  <value name="build">4</value>
   <null name="description"/>
   <value name="created_date">25-06-2026 17:50:38 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-06-25T17:53:58.996075353Z</value>
+  <value name="lastUpdated">2026-06-25T17:54:05.39204627Z</value>
   <value name="wmProjectId">flfd32ea107b9044219062aca45879e0ed</value>
   <value name="creator">M Abdur Rehman Atif</value>
 </Values>
