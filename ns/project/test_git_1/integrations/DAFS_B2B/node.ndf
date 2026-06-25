@@ -45,17 +45,10 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">abdur.atif@umerco.com</value>
-    <value name="createdDate">1782410139208</value>
-    <value name="lastModifiedDate">1782410139208</value>
+    <value name="lastModifiedBy">abdur.atif@umerco.com</value>
+    <value name="lastModifiedDate">1782410331840</value>
     <value name="displayName">DAFS_B2B</value>
     <value name="description"></value>
-    <array name="appList" type="record" depth="1">
-      <record javaclass="com.wm.util.Values">
-        <value name="providerName">WmB2BProvider</value>
-        <value name="id">com.webmethods.integrationcloud.b2b_v2</value>
-      </record>
-    </array>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
       <record name="/0" javaclass="com.wm.util.Values">
         <value name="itemType">CONTROLS</value>
@@ -64,37 +57,6 @@
       <record name="/1" javaclass="com.wm.util.Values">
         <value name="itemType">CONTROLS</value>
         <value name="name">TRANSFORM</value>
-      </record>
-      <record name="/2" javaclass="com.wm.util.Values">
-        <value name="name">webMethods.io B2B</value>
-        <value name="itemType">APPS</value>
-        <null name="operation"/>
-        <value name="id">com.webmethods.integrationcloud.b2b_v2</value>
-        <value name="providerName">WmB2BProvider</value>
-        <value name="allowCustomOperations">false</value>
-        <value name="appType">predefined</value>
-        <Boolean name="hasAccount">true</Boolean>
-        <record name="connection" javaclass="com.wm.util.Values">
-          <value name="connectionName">webMethods_ioB2B_1</value>
-          <value name="connectionType"></value>
-          <null name="description"/>
-        </record>
-        <value name="connectionNSName">webMethods_ioB2B_1</value>
-        <value name="connectionType"></value>
-        <value name="type">REST</value>
-        <value name="version">2</value>
-        <value name="packageName">WmB2BProvider</value>
-        <value name="description">Allows you to interact with webMethods.io B2B, for accepting requests and build integrations for B2B.</value>
-        <null name="extensionName"/>
-        <value name="certified">false</value>
-        <value name="registry">supported</value>
-        <value name="category">connector</value>
-        <value name="registeredDate">21/10/2025</value>
-        <Boolean name="installed">true</Boolean>
-        <Boolean name="latest">true</Boolean>
-        <Boolean name="allowDeleteApplication">false</Boolean>
-        <Boolean name="allowUpdateApplication">false</Boolean>
-        <Boolean name="accountReferenceResolved">true</Boolean>
       </record>
     </record>
   </record>

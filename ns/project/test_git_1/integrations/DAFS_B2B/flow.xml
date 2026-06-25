@@ -10,25 +10,4 @@
 
 <MAP NAME="TRANSFORM" TIMEOUT="" MODE="STANDALONE">
 </MAP>
-
-<INVOKE NAME="Invoke predefined:com.webmethods.integrationcloud.b2b_v2" TIMEOUT="" SERVICE="project.test_git_1.WmB2BProvider.com_webmethods_integrationcloud_b2b_v2.operations.:" VALIDATE-IN="" VALIDATE-OUT="" DISABLED="true">
-  <COMMENT></COMMENT>
-
-  <!-- nodes -->
-
-<MAP NAME="Invoke predefined:com.wm.adapter.wmjdbc.JDBCAdapter" MODE="INPUT">
-  <COMMENT></COMMENT>
-
-  <!-- nodes -->
-
-<MAPSET NAME="Setter" OVERWRITE="true" VARIABLES="false" GLOBALVARIABLES="false" FIELD="/$connectionName;1;0">
-  <DATA ENCODING="XMLValues" I18N="true">
-
-<Values version="2.0">
-  <value name="xml">webMethods_ioB2B_1</value>
-</Values>
-</DATA>
-</MAPSET>
-</MAP>
-</INVOKE>
 </FLOW>
